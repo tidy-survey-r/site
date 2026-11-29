@@ -31,6 +31,8 @@ website:
             href: index.qmd#authors
       - text: "Events"
         href: events.qmd
+      - text: "Pets"
+        href: pets.qmd
       - text: "<button class='nav-btn'>Read the book →</button>"
         href: https://tidy-survey-r.github.io/tidy-survey-book/
         target: _blank

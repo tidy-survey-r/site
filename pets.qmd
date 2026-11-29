@@ -1,0 +1,13 @@
+---
+title: "Meet the pets"
+subtitle: "The furry (and not-so-furry) research assistants behind the book."
+listing:
+  contents:
+    - "pet-metadata.yml"
+  type: grid
+  grid-columns: 3
+  image-height: 250px
+  fields: [image, title, subtitle, description]
+  sort: false
+page-layout: full
+---

@@ -1,0 +1,27 @@
+# One entry per pet. To add a photo, drop it in images/pets/ and set `image`.
+# Until a real photo is added, entries point at images/pets/placeholder.svg.
+#
+# Fields:
+#   title:       pet's name
+#   subtitle:    whose pet it is
+#   description: a short caption or fun fact
+#   image:       path to the photo, e.g. images/pets/biscuit.jpg
+#   image-alt:   short description of the photo for screen readers
+
+- title: "Pet name"
+  subtitle: "Stephanie's pet"
+  description: "A fun fact or caption goes here."
+  image: images/pets/placeholder.svg   # swap for images/pets/stephanie-pet.jpg
+  image-alt: "Placeholder: photo coming soon"
+
+- title: "Pet name"
+  subtitle: "Rebecca's pet"
+  description: "A fun fact or caption goes here."
+  image: images/pets/placeholder.svg   # swap for images/pets/rebecca-pet.jpg
+  image-alt: "Placeholder: photo coming soon"
+
+- title: "Pet name"
+  subtitle: "Isabella's pet"
+  description: "A fun fact or caption goes here."
+  image: images/pets/placeholder.svg   # swap for images/pets/isabella-pet.jpg
+  image-alt: "Placeholder: photo coming soon"
