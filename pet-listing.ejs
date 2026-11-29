@@ -1,0 +1,58 @@
+```{=html}
+<%
+  // Group pets by owner, keeping the order they appear in pet-metadata.yml.
+  const owners = [];
+  const byOwner = {};
+  items.forEach(item => {
+    const o = item.owner || 'Other';
+    if (!byOwner[o]) { byOwner[o] = []; owners.push(o); }
+    byOwner[o].push(item);
+  });
+  const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-');
+%>
+
+<% owners.forEach(owner => { %>
+<section class="pet-owner">
+  <div class="section-label"><%= owner %>'s <%= byOwner[owner].length > 1 ? 'pets' : 'pet' %></div>
+  <div class="pet-grid">
+    <% byOwner[owner].forEach((pet, idx) => {
+         const photos  = pet.photos || [];
+         const gallery = 'pet-' + slug(owner) + '-' + idx;
+         const first   = photos[0];
+    %>
+    <article class="pet-card">
+      <% if (first) { %>
+        <a href="<%= first.src %>" class="lightbox pet-main" data-gallery="<%= gallery %>"
+           data-description="<%= first.caption || '' %>">
+          <img src="<%= first.src %>" alt="<%= first.alt || '' %>" loading="lazy">
+          <% if (photos.length > 1) { %><span class="pet-count"><%= photos.length %> photos</span><% } %>
+        </a>
+      <% } %>
+
+      <% if (photos.length > 1) { %>
+      <div class="pet-thumbs">
+        <% photos.slice(1).forEach(p => { %>
+          <a href="<%= p.src %>" class="lightbox" data-gallery="<%= gallery %>"
+             data-description="<%= p.caption || '' %>">
+            <img src="<%= p.src %>" alt="<%= p.alt || '' %>" loading="lazy">
+          </a>
+        <% }) %>
+      </div>
+      <% } %>
+
+      <div class="pet-body">
+        <h3 class="pet-name"><%= pet.title %></h3>
+        <% if (pet.species) { %><div class="pet-species"><%= pet.species %></div><% } %>
+        <% if (pet.description) { %><p class="pet-description"><%= pet.description %></p><% } %>
+      </div>
+
+      <% /* hidden fields so Quarto's listing JS has something to index */ %>
+      <div class="listing-fields hidden">
+        <span class="listing-title"><%= pet.title %></span>
+      </div>
+    </article>
+    <% }) %>
+  </div>
+</section>
+<% }) %>
+```

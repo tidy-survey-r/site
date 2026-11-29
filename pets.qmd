@@ -4,10 +4,17 @@ subtitle: "The furry (and not-so-furry) research assistants behind the book."
 listing:
   contents:
     - "pet-metadata.yml"
-  type: grid
-  grid-columns: 3
-  image-height: 250px
-  fields: [image, title, subtitle, description]
+  template: pet-listing.ejs
   sort: false
 page-layout: full
+include-in-header:
+  - text: |
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css">
+include-after-body:
+  - text: |
+      <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js"></script>
+      <script>
+        // Click any pet photo to open that pet's photos as a gallery.
+        GLightbox({ selector: '.pet-card .lightbox', loop: true });
+      </script>
 ---

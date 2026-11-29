@@ -1,27 +1,51 @@
-# One entry per pet. To add a photo, drop it in images/pets/ and set `image`.
-# Until a real photo is added, entries point at images/pets/placeholder.svg.
+# One entry per pet. Pets are grouped by `owner` on the page, in the order
+# they appear here, so a person can have as many pets as they like.
 #
 # Fields:
 #   title:       pet's name
-#   subtitle:    whose pet it is
+#   owner:       whose pet it is (first name; used as the section heading)
+#   species:     optional, e.g. "Dog", "Cat", "Bearded dragon"
 #   description: a short caption or fun fact
-#   image:       path to the photo, e.g. images/pets/biscuit.jpg
-#   image-alt:   short description of the photo for screen readers
+#   photos:      one or more photos. The first is the big card image; the
+#                rest show as thumbnails. Clicking any photo opens a gallery.
+#     - src:     path to the photo, e.g. images/pets/stephanie/biscuit-1.jpg
+#       alt:     short description of the photo for screen readers
+#       caption: optional caption shown in the full-size gallery view
+#
+# Until real photos are added, entries point at images/pets/placeholder.svg.
 
 - title: "Pet name"
-  subtitle: "Stephanie's pet"
+  owner: Stephanie
+  species: "Species"
   description: "A fun fact or caption goes here."
-  image: images/pets/placeholder.svg   # swap for images/pets/stephanie-pet.jpg
-  image-alt: "Placeholder: photo coming soon"
+  photos:
+    - src: images/pets/placeholder.svg
+      alt: "Placeholder: photo coming soon"
+      caption: "Photo caption"
+    - src: images/pets/placeholder.svg
+      alt: "Placeholder: photo coming soon"
+      caption: "A second photo of the same pet"
+
+- title: "Another pet"
+  owner: Stephanie
+  species: "Species"
+  description: "A fun fact or caption goes here."
+  photos:
+    - src: images/pets/placeholder.svg
+      alt: "Placeholder: photo coming soon"
 
 - title: "Pet name"
-  subtitle: "Rebecca's pet"
+  owner: Rebecca
+  species: "Species"
   description: "A fun fact or caption goes here."
-  image: images/pets/placeholder.svg   # swap for images/pets/rebecca-pet.jpg
-  image-alt: "Placeholder: photo coming soon"
+  photos:
+    - src: images/pets/placeholder.svg
+      alt: "Placeholder: photo coming soon"
 
 - title: "Pet name"
-  subtitle: "Isabella's pet"
+  owner: Isabella
+  species: "Species"
   description: "A fun fact or caption goes here."
-  image: images/pets/placeholder.svg   # swap for images/pets/isabella-pet.jpg
-  image-alt: "Placeholder: photo coming soon"
+  photos:
+    - src: images/pets/placeholder.svg
+      alt: "Placeholder: photo coming soon"

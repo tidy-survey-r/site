@@ -863,3 +863,86 @@
     overflow-x: auto;
   }
 }
+
+/*--- PETS PAGE ---*/
+
+.pet-owner {
+  margin-bottom: 2.5rem;
+}
+
+.pet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.pet-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(11, 57, 84, 0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+.pet-main {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  background: var(--brand-lightblue2);
+}
+
+.pet-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pet-count {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(11, 57, 84, 0.8);
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+.pet-thumbs {
+  display: flex;
+  gap: 0.4rem;
+  padding: 0.5rem 0.75rem 0;
+  overflow-x: auto;
+}
+
+.pet-thumbs a {
+  flex: 0 0 auto;
+}
+
+.pet-thumbs img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.pet-body {
+  padding: 0.75rem 1rem 1rem;
+}
+
+.pet-name {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.pet-species {
+  color: var(--brand-teal);
+  font-size: 0.9rem;
+}
+
+.pet-description {
+  margin: 0.5rem 0 0;
+}
