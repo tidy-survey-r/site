@@ -1,9 +1,9 @@
-# One entry per pet. Pets are grouped by `owner` on the page, in the order
-# they appear here, so a person can have as many pets as they like.
+# One entry per pet. Pets are shown in a single grid, shuffled into a
+# random order on each page load. A person can have as many pets as they like.
 #
 # Fields:
 #   title:       pet's name
-#   owner:       whose pet it is (first name; used as the section heading)
+#   owner:       whose pet it is (first name; shown on the pet's card)
 #   species:     optional, e.g. "Dog", "Cat", "Bearded dragon"
 #   description: a short caption or fun fact
 #   photos:      one or more photos. The first is the big card image; the
