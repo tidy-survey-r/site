@@ -14,8 +14,30 @@
 #
 # Until real photos are added, entries point at images/pets/placeholder.svg.
 
+# ---- Stephanie ----
+
 - title: "Pet name"
   owner: Stephanie
+  species: "Species"
+  description: "A fun fact or caption goes here."
+  photos:
+    - src: images/pets/placeholder.svg
+      alt: "Placeholder: photo coming soon"
+
+# ---- Rebecca ----
+
+- title: "Pet name"
+  owner: Rebecca
+  species: "Species"
+  description: "A fun fact or caption goes here."
+  photos:
+    - src: images/pets/placeholder.svg
+      alt: "Placeholder: photo coming soon"
+
+# ---- Isabella ----
+
+- title: "First pet name"
+  owner: Isabella
   species: "Species"
   description: "A fun fact or caption goes here."
   photos:
@@ -26,23 +48,7 @@
       alt: "Placeholder: photo coming soon"
       caption: "A second photo of the same pet"
 
-- title: "Another pet"
-  owner: Stephanie
-  species: "Species"
-  description: "A fun fact or caption goes here."
-  photos:
-    - src: images/pets/placeholder.svg
-      alt: "Placeholder: photo coming soon"
-
-- title: "Pet name"
-  owner: Rebecca
-  species: "Species"
-  description: "A fun fact or caption goes here."
-  photos:
-    - src: images/pets/placeholder.svg
-      alt: "Placeholder: photo coming soon"
-
-- title: "Pet name"
+- title: "Second pet name"
   owner: Isabella
   species: "Species"
   description: "A fun fact or caption goes here."
