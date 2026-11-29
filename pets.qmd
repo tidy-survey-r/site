@@ -1,6 +1,6 @@
 ---
 title: "Meet the pets"
-subtitle: "The furry (and not-so-furry) research assistants behind the book."
+subtitle: "The furry research assistants behind the book."
 listing:
   contents:
     - "pet-metadata.yml"
