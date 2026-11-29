@@ -16,13 +16,17 @@
 
 # ---- Stephanie ----
 
-- title: "Pet name"
+- title: "Emmy"
   owner: Stephanie
-  species: "Species"
-  description: "A fun fact or caption goes here."
+  species: "Canine"
+  description: "Emmy works alongside Stephanie every day on a couch that has been occupied rarely by a human and mostly exists for Emmy."
   photos:
-    - src: images/pets/placeholder.svg
-      alt: "Placeholder: photo coming soon"
+    - src: images/pets/emmy-couch-sleeping.jpg
+      alt: "Emmy, a black and white dog, asleep on her back on a brown leather couch with her paws in the air and her head resting on a pillow."
+    - src: images/pets/emmy-outside-happy.jpg
+      alt: "Emmy lying in sunny grass with her front legs stretched out, looking up at the camera with her tongue out."
+    - src: images/pets/emmy-stalk-crop.jpg
+      alt: "Emmy, wearing a red collar, creeping across a green lawn toward the woods, focused on something ahead."
 
 # ---- Rebecca ----
 
