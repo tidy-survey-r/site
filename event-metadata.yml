@@ -4,7 +4,7 @@
   venue: "2026 Use of R in Official Statistics (uRos) Conference"
   location: Paris, France
   date: 2026-11-18
-  upcoming: true
+  upcoming: false
   image: images/allison/table-ship.svg
   path: "https://tidy-survey-r.github.io/uros-2026-tutorial/"
   materials:
